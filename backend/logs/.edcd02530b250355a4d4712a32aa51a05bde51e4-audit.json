@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 15
+    },
+    "auditLog": "C:\\Users\\amrit\\Desktop\\Scalable Backend in Nodejs\\01-Begin\\Scalable-Backend-Repo\\backend\\logs\\.edcd02530b250355a4d4712a32aa51a05bde51e4-audit.json",
+    "files": [
+        {
+            "date": 1763530085458,
+            "name": "C:\\Users\\amrit\\Desktop\\Scalable Backend in Nodejs\\01-Begin\\Scalable-Backend-Repo\\backend\\logs\\2025-11-19-results.log",
+            "hash": "6c14283b4e7105f6ac86922b01ecffd21cc86b5b8107c09f2dbcbd4c09ae8bd1"
+        }
+    ],
+    "hashType": "sha256"
+}

@@ -1,0 +1,8 @@
+{"level":"info","message":"It is running on port number: 8080","timestamp":"2025-11-19T05:28:05.507Z"}
+{"level":"info","message":"It is running on port number: 8080","timestamp":"2025-11-19T05:30:08.941Z"}
+{"level":"debug","message":"http://localhost:27017","timestamp":"2025-11-19T16:40:20.727Z"}
+{"level":"info","message":"Mongoose connection error","timestamp":"2025-11-19T16:40:23.398Z"}
+{"level":"error","timestamp":"2025-11-19T16:40:23.400Z"}
+{"level":"info","message":"server running on port : 8080","timestamp":"2025-11-19T16:40:23.402Z"}
+{"level":"error","message":"Mongoose default connection error: MongoParseError: Invalid scheme, expected connection string to start with \"mongodb://\" or \"mongodb+srv://\"","timestamp":"2025-11-19T16:40:23.405Z"}
+{"level":"info","message":"Mongoose default connection disconnected through app termination","timestamp":"2025-11-19T16:40:52.870Z"}
