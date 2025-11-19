@@ -6,3 +6,9 @@
 {"level":"info","message":"server running on port : 8080","timestamp":"2025-11-19T16:40:23.402Z"}
 {"level":"error","message":"Mongoose default connection error: MongoParseError: Invalid scheme, expected connection string to start with \"mongodb://\" or \"mongodb+srv://\"","timestamp":"2025-11-19T16:40:23.405Z"}
 {"level":"info","message":"Mongoose default connection disconnected through app termination","timestamp":"2025-11-19T16:40:52.870Z"}
+{"level":"debug","message":"http://localhost:27017","timestamp":"2025-11-19T16:47:07.229Z"}
+{"level":"info","message":"Mongoose connection error","timestamp":"2025-11-19T16:47:07.432Z"}
+{"level":"error","timestamp":"2025-11-19T16:47:07.433Z"}
+{"level":"info","message":"server running on port : 8080","timestamp":"2025-11-19T16:47:07.434Z"}
+{"level":"error","message":"Mongoose default connection error: MongoParseError: Invalid scheme, expected connection string to start with \"mongodb://\" or \"mongodb+srv://\"","timestamp":"2025-11-19T16:47:07.436Z"}
+{"level":"info","message":"Mongoose default connection disconnected through app termination","timestamp":"2025-11-19T16:47:15.556Z"}
